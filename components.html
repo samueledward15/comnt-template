@@ -1,0 +1,135 @@
+<!doctype html>
+<!-- Comnt lesson components: every block with its markup. Open this page while writing a lesson. -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكونات درس Comnt</title>
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Lalezar&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="comnt/comnt-lesson.css?v=1">
+  <style>
+    .doc { max-width: 980px; margin: 0 auto; padding: 18px 16px 80px; }
+    .doc h1 { font: 800 34px/1.2 var(--cl-head); margin: 10px 0 6px; }
+    .kits { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 24px; position: sticky; top: 64px; z-index: 5; background: var(--k-bg); padding: 8px 0; }
+    .kits button { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 2.5px solid var(--k-line); background: #fff; color: #22375C; font-weight: 800; cursor: pointer; }
+    .kits button[aria-pressed="true"] { background: var(--k-accent); }
+    .comp { margin: 28px 0; }
+    .comp > h2 { font: 800 22px/1.3 var(--cl-head); margin-bottom: 4px; }
+    .comp > p { color: var(--k-muted); }
+    pre { direction: ltr; text-align: left; overflow-x: auto; background: #22375C; color: #FFFBF3; padding: 14px 16px; border-radius: 18px; font: 13.5px/1.6 ui-monospace, Menlo, Consolas, monospace; margin: 10px 0 0; }
+  </style>
+</head>
+<body data-kit="core">
+<header class="cl-top"><div class="cl-top__in">
+  <a class="cl-brand" href="index.html"><img class="cl-logo" src="comnt/logo.svg" alt="Comnt Academy" width="150" height="40"><img class="cl-logo cl-logo--rev" src="comnt/logo-reverse.svg" alt="Comnt Academy" width="150" height="40"></a>
+  <span class="cl-app">المكونات</span>
+</div></header>
+
+<div class="doc">
+  <h1>مكونات درس Comnt</h1>
+  <p>كل مكوّن هنا شكله بيتغيّر حسب الكيت. انسخ الكود اللي تحت كل واحد وحطه جوه أي خطوة <code>&lt;section data-step="…"&gt;</code>.</p>
+  <div class="kits" role="group" aria-label="الكيت">
+    <button type="button" data-kit-btn="core" aria-pressed="true">core</button>
+    <button type="button" data-kit-btn="physics" aria-pressed="false">physics</button>
+    <button type="button" data-kit-btn="bio" aria-pressed="false">bio</button>
+    <button type="button" data-kit-btn="engineering" aria-pressed="false">engineering</button>
+  </div>
+
+  <main id="course" data-nonav data-store="comnt:components">
+  <article class="cl-unit" data-id="demo" data-nocomment>
+
+    <div class="comp"><h2>سؤال الدرس (hook)</h2><p>أول خطوة في أي درس: رقم الدرس والعنوان والسؤال.</p>
+      <section data-step="hook"><span class="cl-num">1-1</span><h1>عنوان الدرس</h1><div class="cl-question"><b>سؤال الدرس:</b>سؤال من الحياة يشدّ الطالب؟</div></section>
+<pre>&lt;section data-step="hook"&gt;
+  &lt;span class="cl-num"&gt;1-1&lt;/span&gt;
+  &lt;h1&gt;عنوان الدرس&lt;/h1&gt;
+  &lt;div class="cl-question"&gt;&lt;b&gt;سؤال الدرس:&lt;/b&gt;سؤال من الحياة؟&lt;/div&gt;
+&lt;/section&gt;</pre></div>
+
+    <div class="comp"><h2>دكتور نعناع</h2><p>الأوضاع: wave · explain · think · wow · gotit · tea. وزوّد <code>cl-mint--end</code> عشان تقلب الاتجاه.</p>
+      <section data-step="concept" data-notag><div class="cl-mint" data-pose="explain">كلام دكتور نعناع هنا.</div><div class="cl-mint cl-mint--end" data-pose="wow">ونفس الكلام من الناحية التانية!</div></section>
+<pre>&lt;div class="cl-mint" data-pose="explain"&gt;كلام دكتور نعناع&lt;/div&gt;</pre></div>
+
+    <div class="comp"><h2>الأهداف</h2>
+      <section data-step="goals"><ul class="cl-goals"><li>هدف أول</li><li>هدف تاني فيه <b>كلمة مهمة</b></li></ul></section>
+<pre>&lt;ul class="cl-goals"&gt;&lt;li&gt;هدف&lt;/li&gt;…&lt;/ul&gt;</pre></div>
+
+    <div class="comp"><h2>ألوان الأقلام</h2><p>أصفر = قانون أو إجابة · مرجاني = تحذير · أخضر = تأكيد · برتقاني = فخ.</p>
+      <section data-step="concept" data-notag>
+        <div class="cl-formula">F = m a<small>القانون التاني لنيوتن</small></div>
+        <div class="cl-warn"><b>تحذير:</b> نص التحذير.</div>
+        <div class="cl-check"><b>✓</b> نص التأكيد.</div>
+        <div class="cl-trapbox"><b>فخ:</b> نص الفخ.</div>
+        <p>وجوه الكلام: <span class="cl-hl">علامة صفرا</span> · <span class="cl-term" data-say="Acceleration">Acceleration</span> (دوس تسمعها)</p>
+      </section>
+<pre>&lt;div class="cl-formula"&gt;F = m a&lt;small&gt;شرح صغير&lt;/small&gt;&lt;/div&gt;
+&lt;div class="cl-warn"&gt;…&lt;/div&gt;  &lt;div class="cl-check"&gt;…&lt;/div&gt;  &lt;div class="cl-trapbox"&gt;…&lt;/div&gt;
+&lt;span class="cl-hl"&gt;…&lt;/span&gt;   &lt;span class="cl-term" data-say="Acceleration"&gt;Acceleration&lt;/span&gt;</pre></div>
+
+    <div class="comp"><h2>توقّع الأول</h2><p>حط <code>data-right</code> على الإجابة الصح. بعد أول ضغطة الشرح بيظهر.</p>
+      <section data-step="predict"><div class="cl-predict"><p>السؤال؟</p><div class="cl-opts"><button class="cl-opt">اختيار</button><button class="cl-opt" data-right>الاختيار الصح</button></div><div class="cl-why">الشرح.</div></div></section>
+<pre>&lt;div class="cl-predict"&gt;
+  &lt;p&gt;السؤال؟&lt;/p&gt;
+  &lt;div class="cl-opts"&gt;
+    &lt;button class="cl-opt"&gt;اختيار&lt;/button&gt;
+    &lt;button class="cl-opt" data-right&gt;الصح&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class="cl-why"&gt;الشرح&lt;/div&gt;
+&lt;/div&gt;</pre></div>
+
+    <div class="comp"><h2>مثال في 4 خطوات</h2><p><code>data-reveal</code> بيخلّي الخطوات تظهر واحدة واحدة. <code>data-label</code> اسم الخطوة.</p>
+      <section data-step="example"><ol class="cl-steps" data-reveal><li data-label="المعطيات">…</li><li data-label="المطلوب">…</li><li data-label="القانون">…</li><li data-label="الحل">… <span class="cl-answer">الإجابة</span></li></ol></section>
+<pre>&lt;ol class="cl-steps" data-reveal&gt;
+  &lt;li data-label="المعطيات"&gt;…&lt;/li&gt; &lt;li data-label="المطلوب"&gt;…&lt;/li&gt;
+  &lt;li data-label="القانون"&gt;…&lt;/li&gt; &lt;li data-label="الحل"&gt;… &lt;span class="cl-answer"&gt;الإجابة&lt;/span&gt;&lt;/li&gt;
+&lt;/ol&gt;</pre></div>
+
+    <div class="comp"><h2>إجابة مستخبية</h2>
+      <section data-step="try"><details class="cl-reveal"><summary>شوف الإجابة</summary><p>الإجابة هنا.</p></details></section>
+<pre>&lt;details class="cl-reveal"&gt;&lt;summary&gt;شوف الإجابة&lt;/summary&gt;&lt;p&gt;…&lt;/p&gt;&lt;/details&gt;</pre></div>
+
+    <div class="comp"><h2>إطار المعمل</h2><p>جوّاه أي حاجة تفاعلية (SVG أو canvas + JS). المعمل بيقدر يسمع للحدث <code>comnt:step</code> عشان يبدأ لما خطوته تظهر.</p>
+      <section data-step="explore"><div class="cl-lab"><div class="cl-lab__head">اسم المعمل</div><label>سلايدر <input type="range"></label></div></section>
+<pre>&lt;div class="cl-lab"&gt;&lt;div class="cl-lab__head"&gt;اسم المعمل&lt;/div&gt; … &lt;/div&gt;
+&lt;script&gt;
+  document.addEventListener('comnt:step', e =&gt; { if (e.detail.step === 'l1-explore') start(); });
+&lt;/script&gt;</pre></div>
+
+    <div class="comp"><h2>فخ امتحان</h2>
+      <section data-step="trap"><div class="cl-wrongright"><div><b>✗ الفخ</b>الغلط الشائع</div><div><b>✓ الصح</b>الصح</div></div></section>
+<pre>&lt;div class="cl-wrongright"&gt;&lt;div&gt;&lt;b&gt;✗ الفخ&lt;/b&gt;…&lt;/div&gt;&lt;div&gt;&lt;b&gt;✓ الصح&lt;/b&gt;…&lt;/div&gt;&lt;/div&gt;</pre></div>
+
+    <div class="comp"><h2>في الخمسينة · الملخص</h2>
+      <section data-step="khamseena"><div class="cl-khamseena"><p>معلومة صغيرة أثرها كبير.</p></div></section>
+      <section data-step="summary" style="margin-top:12px"><ul class="cl-summary"><li>نقطة</li><li>نقطة</li></ul></section>
+<pre>&lt;div class="cl-khamseena"&gt;&lt;p&gt;معلومة&lt;/p&gt;&lt;/div&gt;
+&lt;ul class="cl-summary"&gt;&lt;li&gt;…&lt;/li&gt;&lt;/ul&gt;</pre></div>
+
+    <div class="comp"><h2>الكويز</h2><p><code>data-hint</code> اختياري. النتيجة بتتحسب وتتحفظ لوحدها.</p>
+      <section data-step="quiz"><div class="cl-quiz"><div class="cl-q" data-hint="تلميح صغير"><p>سؤال؟</p><div class="cl-opts"><button class="cl-opt" data-right>صح</button><button class="cl-opt">غلط</button></div><div class="cl-why">ليه.</div></div></div></section>
+<pre>&lt;div class="cl-quiz"&gt;
+  &lt;div class="cl-q" data-hint="تلميح"&gt;
+    &lt;p&gt;سؤال؟&lt;/p&gt;
+    &lt;div class="cl-opts"&gt;&lt;button class="cl-opt" data-right&gt;صح&lt;/button&gt;&lt;button class="cl-opt"&gt;غلط&lt;/button&gt;&lt;/div&gt;
+    &lt;div class="cl-why"&gt;ليه&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre></div>
+
+    <div class="comp"><h2>فيديو يوتيوب وجدول</h2><p>الفيديو مش بيحمّل غير لما الطالب يدوس، عشان الصفحة تفضل خفيفة.</p>
+      <section data-step="video"><div class="cl-video" data-yt="Hn_iozUo9m4" data-title="Understanding and Analysing Trusses · The Efficient Engineer"></div>
+      <div class="cl-table"><table><tr><th>الكمية</th><th>الوحدة</th></tr><tr><td>القوة</td><td class="en">N</td></tr></table></div></section>
+<pre>&lt;div class="cl-video" data-yt="VIDEO_ID" data-title="اسم الفيديو"&gt;&lt;/div&gt;
+&lt;div class="cl-table"&gt;&lt;table&gt;…&lt;/table&gt;&lt;/div&gt;</pre></div>
+  </article>
+  </main>
+</div>
+<script src="comnt/comnt-lesson.js?v=1"></script>
+<script>
+  document.querySelectorAll('[data-kit-btn]').forEach(b => b.addEventListener('click', () => {
+    document.body.dataset.kit = b.dataset.kitBtn;
+    document.querySelectorAll('[data-kit-btn]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  }));
+</script>
+</body>
+</html>

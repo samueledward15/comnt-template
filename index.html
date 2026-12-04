@@ -1,0 +1,268 @@
+<!doctype html>
+<!-- =====================================================================
+  Comnt lesson template.  HOW TO USE: read HOW-TO-ADD-A-LESSON.md
+  - Pick a kit on <body data-kit="core | physics | bio | engineering">
+  - The course tree lives inside <main id="course">:
+      .cl-folder  (a folder on the home screen; folders can nest)
+        .cl-unit  (one lesson)
+          <section data-step="…"> (one screen of the lesson)
+  - Step types: hook, goals, predict, explore, concept, example, try, irl,
+    khamseena, trap, summary, challenge, quiz, video, comment (added for you).
+===================================================================== -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>إزاي تذاكر مع Comnt · كومنت أكاديمي</title>
+  <meta name="description" content="درس قصير بيعلّمك إزاي تذاكر مع Comnt: توقّع، جرّب، افتكر. تفاعلي ومجاني.">
+  <meta name="theme-color" content="#FFFBF3">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Comnt">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Lalezar&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="comnt/comnt-lesson.css?v=1">
+  <link rel="stylesheet" href="comnt/comnt-nav.css?v=1">
+</head>
+<body data-kit="core">
+
+<header class="cl-top">
+  <div class="cl-top__in">
+    <a class="cl-brand" href="#home" aria-label="الرئيسية">
+      <img class="cl-logo" src="comnt/logo.svg" alt="Comnt Academy" width="150" height="40">
+      <img class="cl-logo cl-logo--rev" src="comnt/logo-reverse.svg" alt="Comnt Academy" width="150" height="40">
+    </a>
+    <span class="cl-app">ابدأ هنا</span>
+    <span class="cl-spacer"></span>
+    <button class="cl-iconbtn" type="button" data-cl-fullscreen aria-label="ملء الشاشة">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- The course. data-* here fill the home screen. -->
+<main id="course"
+      data-title="إزاي تذاكر مع Comnt"
+      data-eyebrow="كومنت أكاديمي · ابدأ هنا"
+      data-lead="درس قصير قبل أي مادة: هتعرف إزاي تمشي في الدروس، وليه بنخليك تتوقّع وتجرّب وتفتكر."
+      data-store="comnt:start"
+      data-hub="https://comnt-academy.vercel.app/">
+
+  <!-- FOLDER: shows on the home screen -->
+  <section class="cl-folder" data-id="start" data-big data-icon="🚀"
+           data-title="ابدأ هنا" data-sub="درس واحد، 15 دقيقة، وهتذاكر بعده أي مادة أسهل"
+           data-lead="الدرس ده بيمشي خطوة خطوة. دوس «الجاي» تحت عشان تكمّل.">
+
+    <!-- UNIT: one lesson. Every <section data-step> is one screen. -->
+    <article class="cl-unit" data-id="how" data-num="0" data-title="إزاي تذاكر مع Comnt"
+             data-teaser="ليه ممكن تقرا الدرس 3 مرات وبرضه تنساه؟">
+
+      <section data-step="hook">
+        <span class="cl-num">0</span>
+        <h1>إزاي تذاكر مع Comnt</h1>
+        <div class="cl-mint" data-pose="wave">أهلًا! أنا دكتور نعناع. جهّز الشاي وتعالى نبدأ.</div>
+        <div class="cl-question"><b>سؤال الدرس:</b>ليه ممكن تقرا الدرس 3 مرات، وتحس إنك فاهمه، وبرضه تنساه في الامتحان؟</div>
+        <p class="cl-muted" style="margin-top:14px">مش هنجاوب دلوقتي. خلّي السؤال في دماغك، وفي آخر الدرس هترجعله.</p>
+      </section>
+
+      <section data-step="goals">
+        <h2>في آخر الدرس ده هتكون قادر إنك:</h2>
+        <ul class="cl-goals">
+          <li>تمشي في أي درس في Comnt خطوة خطوة، وتعرف كل جزء فيه بيعمل إيه.</li>
+          <li>تفهم ليه بنخليك <b>تتوقّع</b> و<b>تجرّب</b> قبل ما نشرحلك.</li>
+          <li>تستخدم الكويز والكومنت عشان المعلومة تثبت وما تتنسيش.</li>
+        </ul>
+      </section>
+
+      <section data-step="predict">
+        <h2>قبل ما نشرح… توقّع!</h2>
+        <div class="cl-predict">
+          <p>عندك امتحان بعد أسبوع. إيه أحسن طريقة تثبّت بيها الدرس؟</p>
+          <div class="cl-opts">
+            <button class="cl-opt">أقراه تاني وتالت لحد ما أحس إني حافظه</button>
+            <button class="cl-opt">أعلّم عليه كله بالهايلايتر</button>
+            <button class="cl-opt" data-right>أقفل الكتاب وأحاول أفتكر وأحل أسئلة، وأكرّر ده على كذا يوم</button>
+            <button class="cl-opt">أذاكره كله مرة واحدة ليلة الامتحان</button>
+          </div>
+          <div class="cl-why">
+            الإجابة التالتة. لما بتحاول <b>تفتكر</b> المعلومة من غير ما تبص، مخّك بيقوّي الطريق اللي بيوصلها. ده اسمه
+            <span class="cl-term" data-say="Retrieval practice">Retrieval practice</span>.
+            ولما تكرّره على كذا يوم بدل يوم واحد، بيبقى أقوى كمان.
+          </div>
+        </div>
+      </section>
+
+      <section data-step="explore" data-title="معمل النسيان">
+        <h2>جرّب بإيدك: إمتى بتنسى؟</h2>
+        <p>الخط ده بيوضّح <b>بشكل تقريبي</b> إزاي المعلومة بتضعف مع الأيام. زوّد عدد المراجعات وشوف بيحصل إيه.</p>
+        <div class="cl-lab" id="forget-lab">
+          <div class="cl-lab__head">منحنى النسيان</div>
+          <svg viewBox="0 0 320 180" role="img" aria-label="رسم منحنى النسيان" style="width:100%;height:auto;direction:ltr">
+            <g stroke="#22375C" stroke-width="2" fill="none"><path d="M30 10V150H310"/></g>
+            <g font-family="DM Sans" font-size="10" fill="#4A5D80"><text x="4" y="14">100%</text><text x="10" y="153">0</text><text x="292" y="168">30 days</text></g>
+            <path id="fl-curve" fill="none" stroke="#7BB526" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+            <g id="fl-dots"></g>
+          </svg>
+          <label for="fl-n">عدد المراجعات: <b id="fl-nv">0</b></label>
+          <input id="fl-n" type="range" min="0" max="4" step="1" value="0">
+          <p id="fl-out" style="margin-top:10px;font-weight:700"></p>
+          <p class="cl-muted" style="font-size:14px">النموذج للتوضيح بس، والأرقام بتختلف من شخص لشخص ومن معلومة لمعلومة.</p>
+        </div>
+        <script>
+          // Lab pattern: plain JS inside the step. Runs once; redraws on input.
+          (function () {
+            const days = [1, 3, 7, 14];               // review days (spaced)
+            const n = document.getElementById('fl-n'), nv = document.getElementById('fl-nv');
+            const curve = document.getElementById('fl-curve'), dots = document.getElementById('fl-dots'), out = document.getElementById('fl-out');
+            const X = d => 30 + d * 280 / 30, Y = r => 150 - r * 140;
+            function memory(t, k) {                    // illustrative power-law forgetting; each review resets recall and slows forgetting
+              let last = 0, s = 1;
+              for (let i = 0; i < k; i++) { if (t >= days[i]) { last = days[i]; s *= 4; } }
+              return Math.pow(1 + (t - last) / s, -0.5);
+            }
+            function draw() {
+              const k = +n.value; nv.textContent = k;
+              let d = ''; for (let t = 0; t <= 30; t += 0.25) d += (t ? 'L' : 'M') + X(t).toFixed(1) + ' ' + Y(memory(t, k)).toFixed(1);
+              curve.setAttribute('d', d);
+              dots.innerHTML = days.slice(0, k).map(x => `<circle cx="${X(x)}" cy="${Y(1)}" r="5" fill="#EFD349" stroke="#22375C" stroke-width="2"/>`).join('');
+              const r = Math.round(memory(30, k) * 100);
+              out.textContent = k ? `مع ${k} مراجعات متباعدة، بعد 30 يوم لسه فاكر حوالي ${r}% في النموذج ده.` : `من غير مراجعة، بعد 30 يوم فاكر حوالي ${r}% بس في النموذج ده.`;
+            }
+            n.addEventListener('input', draw); draw();
+          })();
+        </script>
+      </section>
+
+      <section data-step="concept">
+        <h2>3 حاجات بنعملها في كل درس</h2>
+        <div class="cl-grid2">
+          <div>
+            <h3>1. توقّع الأول</h3>
+            <p>لما تخمّن قبل ما تعرف الإجابة، بتركّز أكتر وإنت بتتعلّمها، حتى لو تخمينك طلع غلط.</p>
+            <h3>2. جرّب بإيدك</h3>
+            <p>المعامل بتخليك تشوف الفكرة بتحصل قدامك، بدل ما تحفظها كلام.</p>
+            <h3>3. افتكر من غير ما تبص</h3>
+            <p>الكويز مش امتحان. ده تمرين للمخ عشان يفتكر، وده أقوى من القراية.</p>
+          </div>
+          <div>
+            <div class="cl-formula">الفهم = توقّع + تجربة + استرجاع<small>القانون الأصفر = حاجة مهمة تحفظها</small></div>
+            <div class="cl-warn"><b>خلّي بالك:</b> القراية لوحدها بتديك إحساس إنك فاهم، وده إحساس ممكن يخدعك.</div>
+            <div class="cl-check"><b>✓ علامة إنك فهمت:</b> تقدر تشرح الفكرة لصاحبك من غير ما تبص في الكتاب.</div>
+          </div>
+        </div>
+      </section>
+
+      <section data-step="example" data-title="مثال: 30 دقيقة مذاكرة">
+        <h2>مثال محلول: إزاي تذاكر درس جديد في 30 دقيقة</h2>
+        <ol class="cl-steps" data-reveal>
+          <li data-label="5 دقايق"><b>اقرا سؤال الدرس</b> واكتب توقّعك في ورقة، حتى لو مش متأكد.</li>
+          <li data-label="10 دقايق"><b>امشي في الشرح والتجارب</b> خطوة خطوة، وغيّر في كل معمل بنفسك.</li>
+          <li data-label="10 دقايق"><b>اقفل كل حاجة وحل الكويز.</b> اللي غلطت فيه، ارجع لجزءه بس.</li>
+          <li data-label="5 دقايق"><b>اكتب في «سيب كومنت»</b> أكتر حاجة لسه مش واضحة. <span class="cl-answer">المجموع = 30 دقيقة</span></li>
+        </ol>
+      </section>
+
+      <section data-step="try">
+        <h2>جرّب دلوقتي!</h2>
+        <p>من غير ما ترجع لفوق: إيه الـ 3 حاجات اللي بنعملها في كل درس؟ قولهم بصوت عالي أو اكتبهم.</p>
+        <details class="cl-reveal"><summary>شوف الإجابة</summary><p>توقّع الأول ← جرّب بإيدك ← افتكر من غير ما تبص. لو قلتهم صح، إنت لسه عامل Retrieval practice دلوقتي 😉</p></details>
+      </section>
+
+      <section data-step="irl">
+        <div class="cl-irl-pic" aria-hidden="true">🎮</div>
+        <h2>زي ما بتتعلّم لعبة جديدة</h2>
+        <p>محدش بيقرا كتالوج اللعبة كله الأول. بتلعب، وتغلط، وتجرّب تاني، ومع الوقت بتبقى شاطر. المذاكرة مع Comnt ماشية بنفس الطريقة: جرّب، اغلط، وافتكر.</p>
+      </section>
+
+      <section data-step="khamseena">
+        <h2>معلومة في الخمسينة</h2>
+        <div class="cl-khamseena">
+          <p>سنة 1885 العالم الألماني <b>هيرمان إبنجهاوس</b> جرّب على نفسه: حفظ كلمات ملهاش معنى، وقاس بينساها بسرعة قد إيه. ومن هنا جت فكرة <span class="cl-term" data-say="Forgetting curve">Forgetting curve</span> اللي جرّبتها في المعمل.</p>
+        </div>
+      </section>
+
+      <section data-step="trap">
+        <h2>فخ امتحان!</h2>
+        <div class="cl-wrongright">
+          <div><b>✗ الفخ</b>«فهمت الدرس وأنا بقراه، يبقى خلاص هعرف أحل.»</div>
+          <div><b>✓ الصح</b>إنك تتعرّف على الإجابة وهي قدامك حاجة، وإنك تطلّعها من دماغك حاجة تانية. والامتحان بيطلب التانية.</div>
+        </div>
+        <div class="cl-trapbox" style="margin-top:14px"><b>الحل:</b> بعد كل درس، حل الكويز من غير ما تبص.</div>
+      </section>
+
+      <section data-step="summary">
+        <h2>الملخص وإجابة سؤال الدرس</h2>
+        <div class="cl-question"><b>ليه بننسى رغم إننا قرينا 3 مرات؟</b>لأن القراية بتعلّمك تتعرّف على المعلومة وهي قدامك، مش إنك تفتكرها لوحدك. الحل إنك تتوقّع وتجرّب وتحل أسئلة من غير ما تبص، وتراجع على كذا يوم.</div>
+        <ul class="cl-summary" style="margin-top:14px">
+          <li>كل درس في Comnt بيمشي خطوة خطوة، وزرار «الجاي» تحت بيكمّلك.</li>
+          <li>توقّع قبل ما تعرف، وجرّب في المعمل بإيدك.</li>
+          <li>الكويز تمرين للمخ، مش امتحان.</li>
+          <li>المراجعة على كذا يوم أحسن من مراجعة طويلة في يوم واحد.</li>
+        </ul>
+      </section>
+
+      <section data-step="challenge">
+        <h2>تحدّي الأسبوع</h2>
+        <p>ذاكر درس النهارده بالطريقة دي، وبعد 3 أيام حل الكويز بتاعه تاني <b>من غير ما تراجع</b>. قارن نتيجتك بأول مرة، واكتبها في الكومنت.</p>
+        <div class="cl-mint cl-mint--end" data-pose="think">لو النتيجة نزلت شوية، ده طبيعي. المراجعة اللي جاية هتثبّتها أكتر.</div>
+      </section>
+
+      <section data-step="quiz">
+        <h2>الكويز</h2>
+        <div class="cl-quiz">
+          <div class="cl-q" data-hint="فكّر في المعمل: إيه اللي كان بيرفع الخط تاني؟">
+            <p>إيه اللي بيخلّي المعلومة تثبت أكتر مع الوقت؟</p>
+            <div class="cl-opts">
+              <button class="cl-opt">إنك تقراها كتير في يوم واحد</button>
+              <button class="cl-opt" data-right>إنك تراجعها على كذا يوم متباعدين</button>
+              <button class="cl-opt">إنك تعلّم عليها بالهايلايتر</button>
+            </div>
+            <div class="cl-why">المراجعة المتباعدة هي اللي بتبطّأ النسيان، زي ما شفت في منحنى النسيان.</div>
+          </div>
+          <div class="cl-q">
+            <p>الجزء اللي اسمه «توقّع الأول» فايدته إيه؟</p>
+            <div class="cl-opts">
+              <button class="cl-opt">إنه يختبرك ويديك درجة</button>
+              <button class="cl-opt" data-right>إنه يخلّيك تركّز أكتر وإنت بتتعلّم، حتى لو توقّعك غلط</button>
+              <button class="cl-opt">ملوش فايدة، ممكن تعدّيه</button>
+            </div>
+            <div class="cl-why">التخمين قبل ما تعرف الإجابة بيخلّي مخّك مستعد ومركّز على اللي جاي.</div>
+          </div>
+          <div class="cl-q" data-hint="الامتحان بيطلب منك تطلّع الإجابة من دماغك.">
+            <p>إيه الفخ في جملة «فهمت وأنا بقرا، يبقى هعرف أحل»؟</p>
+            <div class="cl-opts">
+              <button class="cl-opt" data-right>إن التعرّف على المعلومة وهي قدامك غير إنك تفتكرها لوحدك</button>
+              <button class="cl-opt">مفيش فخ، الجملة صح</button>
+              <button class="cl-opt">إن القراية دايمًا غلط</button>
+            </div>
+            <div class="cl-why">القراية مفيدة، بس لوحدها مش كفاية. لازم تجرّب تفتكر من غير ما تبص.</div>
+          </div>
+          <div class="cl-q">
+            <p>اللون الأصفر في دروس Comnt معناه إيه؟</p>
+            <div class="cl-opts">
+              <button class="cl-opt">تحذير</button>
+              <button class="cl-opt" data-right>قانون أو إجابة مهمة</button>
+              <button class="cl-opt">فخ امتحان</button>
+            </div>
+            <div class="cl-why">الأصفر للقوانين والإجابات، والمرجاني للتحذيرات، والأخضر للتأكيد إنك صح، والبرتقاني لفخاخ الامتحان.</div>
+          </div>
+        </div>
+      </section>
+      <!-- «سيب كومنت» is added automatically at the end of every lesson -->
+    </article>
+  </section>
+
+  <!-- A folder marked data-soon shows as “قريبًا” on the home screen -->
+  <section class="cl-folder" data-id="more" data-soon data-icon="📁" data-title="نصايح المذاكرة" data-sub="قريبًا"></section>
+</main>
+
+<footer class="cl-foot">© كومنت أكاديمي · اتعلّم بإيدك، مش بعينك بس.</footer>
+
+<script src="comnt/comnt-lesson.js?v=1"></script>
+<script src="comnt/comnt-nav.js?v=1"></script>
+</body>
+</html>
