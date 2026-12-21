@@ -252,3 +252,8 @@ details.cl-reveal > :not(summary) { padding: 0 16px 14px; }
   .cl-steps > li { padding-inline-start: 52px; }
   .cl-formula { font-size: 19px; }
 }
+
+/* full screen fallback (iPhone Safari has no full screen API): hide the top bar; a short note explains */
+html.cl-focus .cl-top { display: none; }
+.cl-toast { position: fixed; inset-inline: 12px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 1100; padding: 10px 14px; border-radius: 14px; background: #013869; color: #FFFFFF; border: 2px solid #EFD349; font: 600 14px/1.6 "IBM Plex Sans Arabic", "DM Sans", sans-serif; text-align: center; }
+.cl-toast[hidden] { display: none; }
