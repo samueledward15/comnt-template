@@ -22,9 +22,9 @@
 ## 3. اعمل الفولدرات
 كل `cl-folder` بيظهر كارت في الصفحة الرئيسية، والفولدرات ممكن تبقى جوه بعض:
 ```html
-<section class="cl-folder" data-id="ch1" data-big data-icon="📂"
+<section class="cl-folder" data-id="ch1" data-big data-icon="folder"
          data-title="الفصل الأول: الكهربية" data-sub="5 دروس">
-  <section class="cl-folder" data-id="l1" data-icon="⚡" data-title="الدرس الأول">…</section>
+  <section class="cl-folder" data-id="l1" data-icon="cables" data-title="الدرس الأول">…</section>
   …
 </section>
 <section class="cl-folder" data-id="ch2" data-soon data-title="الفصل التاني"></section>
@@ -41,12 +41,13 @@
   …
 </article>
 ```
-**الترتيب الثابت** (✅ = لازم يكون موجود):
-`hook ✅ · goals ✅ · predict · explore · concept ✅ · example ✅ · try ✅ · irl · khamseena · trap ✅ · summary ✅ · challenge · quiz ✅` وخطوة `comment` بتتضاف لوحدها في الآخر.
+**الترتيب الثابت** (* = لازم يكون موجود):
+`hook* · goals* · predict · explore · concept* · example* · try* · irl · khamseena · trap* · summary* · challenge · quiz*` وخطوة `comment` بتتضاف لوحدها في الآخر.
 
 - أي خطوة تقدر تديها اسم خاص: `data-title="معمل النسيان"`.
 - المكونات وشكلها والكود بتاعها في صفحة **`components.html`**. افتحها وانسخ منها.
-- ألوان الأقلام: 🟡 `cl-formula` قوانين وإجابات · 🔴 `cl-warn` تحذيرات · 🟢 `cl-check` تأكيد · 🟠 `cl-trapbox` فخاخ.
+- **من غير emojis خالص.** الأيقونات من `comnt/comnt-icons.js`: `<i data-ci="battery"></i>` أو `data-icon="battery"` للفولدر، وجوّه رسمة SVG استخدم `ComntIcons.put(g, name, x, y, size, color)`. أيقونة جديدة؟ ارسمها في `comnt-bio/tools/icons_src.py` وضيفها للـdesign system.
+- ألوان الأقلام: أصفر `cl-formula` قوانين وإجابات · أحمر `cl-warn` تحذيرات · أخضر `cl-check` تأكيد · برتقالي `cl-trapbox` فخاخ.
 - الشرح بالعامية، والأسئلة بالفصحى، والأرقام والرموز والوحدات بالإنجليزي.
 
 ## 5. اربطها بالموقع الرئيسي
